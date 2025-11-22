@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Moodify</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Full-window interactive loading overlay that shows Logo.png -->
+  <div id="loader" class="loader" role="status" aria-live="polite">
+    <div class="loader-inner">
+      <img src="/static/Logo.png" alt="Moodify logo" class="loader-logo" onerror="this.style.display='none'" />
+      <div class="loader-bubbles">
+        <span style="--i:0"></span>
+        <span style="--i:1"></span>
+        <span style="--i:2"></span>
+      </div>
+      <div class="loader-text">Moodify</div>
+    </div>
+  </div>
+
+  <main class="app">
+    <header class="top">
+      <div class="brand">
+        <img src="/static/Logo.png" alt="Moodify logo" class="logo" onerror="this.style.display='none'"/>
+        <div class="title-wrap">
+          <h1 class="brand-title">Moodify</h1>
+          <div class="tagline">Emotion-Based Text Rewriter</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <label for="inputText">Input Text</label>
+      <textarea id="inputText" placeholder="Type something..." rows="5"></textarea>
+
+      <div class="controls">
+        <div class="select-wrapper">
+          <select id="emotionSelect">
+            <option>Happy</option>
+            <option>Angry</option>
+            <option>Sad</option>
+            <option>Sarcastic</option>
+            <option>Romantic</option>
+            <option>Friendly</option>
+            <option selected>Neutral</option>
+          </select>
+          <div class="select-underline"></div>
+        </div>
+        <label class="checkbox"><input type="checkbox" id="emojiToggle" checked/> Emojis</label>
+        <button id="generate">Rewrite</button>
+      </div>
+
+      <label for="outputText">Rewritten Text</label>
+      <div id="outputText" class="output" aria-live="polite"></div>
+    </section>
+
+    <footer class="foot">&copy; 2025 Chaithali S. All rights reserved.</footer>
+    <footer class="foot">Made with ❤️</footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
